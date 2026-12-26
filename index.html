@@ -434,6 +434,8 @@
   @media (max-width: 860px) and (orientation: portrait) and (min-aspect-ratio: 2/5) {
     #uslugi { margin-top: calc(-1 * max(0px, 100svh - 177.78vw)); position: relative; z-index: 3; }
   }
+  .foot__policy { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; transition: color .16s ease; }
+  .foot__policy:hover, .foot__policy:focus-visible { color: var(--v-accent); }
 </style>
 </head>
 <body>
@@ -764,6 +766,7 @@
       <div class="sitefoot__bottom">
         <span>Ясно · психолог · {{город}}</span>
         <span data-slot-optional>{{юрлицо}} · ИНН {{ИНН}}</span>
+        <a class="foot__policy" href="policy.html">Политика обработки персональных данных</a>
       </div>
     </div>
   </footer>
